@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Options | PsyBloom</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f5f8fa;
+            color: #333;
+        }
+
+        .container {
+            padding: 50px 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 40px;
+            color: #2c3e50;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .support-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .support-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .support-card .card-content {
+            padding: 20px;
+        }
+
+        .support-card h3 {
+            margin: 0 0 10px;
+            font-size: 20px;
+            color: #34495e;
+        }
+
+        .support-card p {
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        /* Hover Effects */
+        .support-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .support-card.couples:hover {
+            background-color: #ffe9ec;
+        }
+
+        .support-card.family:hover {
+            background-color: #e6f9ff;
+        }
+
+        .support-card.children:hover {
+            background-color: #f3ffe6;
+        }
+
+        .support-card.parents:hover {
+            background-color: #fff8e1;
+        }
+
+        .container {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 50px;
+        }
+
+        .therapist-bar {
+            margin-top: 5px;
+            margin-bottom: 25px;
+            width: 700px;
+            height: 60px;
+            margin-left: 25%;
+            background: #dff6ff;
+            border-left: 6px solid #00aaff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: background 0.3s ease, color 0.3s ease;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .therapist-bar:hover {
+            background: #c4efff;
+        }
+
+        .therapist-bar span {
+            font-size: 30px;
+            align-items: center;
+            font-weight: 600;
+            color: #006c91;
+
+        }
+
+        .contact-form {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-image: url(sl_062323_60550_16.jpg);
+            background-size: cover;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            width: 90%;
+            max-width: 420px;
+        }
+
+        .contact-form h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 20px;
+            color: #006c91;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #2f2424;
+            border-radius: 10px;
+            font-size: 14px;
+            font-family: inherit;
+            transition: border 0.3s ease;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #00aaff;
+            outline: none;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 12px;
+            background-color: #00aaff;
+            border: none;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background-color: #008ecc;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+            font-size: 14px;
+            font-family: inherit;
+            background: rgba(255, 255, 255, 0.10);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+
+            color: white;
+            transition: border 0.3s ease, background 0.3s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>How can we help you find the resources, tools, or support you need?</h1>
+        <div class="card-grid">
+
+            <!-- Couples Card -->
+            <div class="support-card couples">
+                <img src="young-people-teenagers-couple-girl-260nw-1879295314.jpg" alt="Couples Counseling">
+                <div class="card-content">
+                    <h3>Couples</h3>
+                    <p>Improve communication, resolve conflicts, and build stronger, healthier relationships.</p>
+                </div>
+            </div>
+
+            <!-- Family Card -->
+            <div class="support-card family">
+                <img src="young-family-teenage-boy-office-family-therapist-psychologist-vector-flat-cartoon-illustration-psychotherapy-165822058.webp"
+                    alt="Family Therapy">
+                <div class="card-content">
+                    <h3>Family</h3>
+                    <p>Supportive guidance to foster harmony, understanding, and resilience within families.</p>
+                </div>
+            </div>
+
+            <!-- Children Card -->
+            <div class="support-card children">
+                <img src="child-psychologist-flat-concept-vector.jpg" alt="Child Therapy">
+                <div class="card-content">
+                    <h3>Children</h3>
+                    <p>Gentle, age-appropriate support for emotional regulation, behavior, and development.</p>
+                </div>
+            </div>
+
+            <!-- Parents Card -->
+            <div class="support-card parents">
+                <img src="parent-cartoon-family-326153217.webp" alt="Parent Support">
+                <div class="card-content">
+                    <h3>Parents</h3>
+                    <p>Tools and strategies for mindful parenting, support, and child-focused guidance.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- Therapist CTA bar -->
+    <div class="therapist-bar" onclick="openForm()">
+        <span>Looking for a Therapist? ➡</span>
+    </div>
+    <!-- -------form------- -->
+    <div class="contact-form" id="popupForm">
+        <h3>Request an Appointment</h3>
+        <form id="therapyForm">
+            <input type="text" id="firstName" placeholder="First Name" required>
+            <input type="text" id="lastName" placeholder="Last Name" required>
+            <textarea id="issue" rows="4" placeholder="Describe your issue..." required></textarea>
+            <button type="submit">Send Request</button>
+        </form>
+    </div>
+
+
+    <script>
+        function openForm() {
+            alert("Form will open here soon...");
+            // In next step, we will add the full form popup or redirect
+        }
+    </script>
+
+    <script>
+        // باز کردن فرم
+        function openForm() {
+            document.getElementById("popupForm").style.display = "block";
+        }
+
+        // اتصال به EmailJS
+        function sendEmail(e) {
+            e.preventDefault(); // نگذارد فرم ری‌لود شود
+
+            const firstName = document.getElementById("firstName").value;
+            const lastName = document.getElementById("lastName").value;
+            const issue = document.getElementById("issue").value;
+
+            // Replace with your own EmailJS info
+            emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+                first_name: firstName,
+                last_name: lastName,
+                user_issue: issue,
+            }).then(
+                () => {
+                    alert("Your request has been sent!");
+                    document.getElementById("therapyForm").reset();
+                    document.getElementById("popupForm").style.display = "none";
+                },
+                (error) => {
+                    alert("Failed to send. Please try again.");
+                    console.error(error);
+                }
+            );
+        }
+
+        // اتصال تابع به فرم
+        document.addEventListener("DOMContentLoaded", function () {
+            document.getElementById("therapyForm").addEventListener("submit", sendEmail);
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | PsyBloom</title>
+    <link rel="stylesheet" href="contact-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to right, #fbe9f2, #e5f2fc);
+        color: #333;
+    }
+
+    .contact-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        min-height: 100vh;
+        padding: 40px;
+        box-sizing: border-box;
+    }
+
+    .contact-left {
+        flex: 1;
+        min-width: 300px;
+        padding: 30px;
+        background: linear-gradient(to bottom, #ffdde1, #f0faff);
+        border-radius: 16px 0 0 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 12px 15px;
+        margin-bottom: 15px;
+        border: none;
+        border-radius: 8px;
+        background: #ffffffcc;
+        font-size: 14px;
+        outline: none;
+    }
+
+    .contact-form button {
+        width: 100%;
+        padding: 12px;
+        background-color: #a64ac9;
+        border: none;
+        color: white;
+        font-weight: bold;
+        border-radius: 50px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .social-links {
+        margin: 20px 0;
+    }
+
+    .social-links a {
+        margin-right: 15px;
+        color: #a64ac9;
+        font-size: 20px;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    .social-links a:hover {
+        color: #7c2e8e;
+    }
+
+    .contact-text h2 {
+        margin: 20px 0 10px;
+        color: #7c2e8e;
+    }
+
+    .contact-text p {
+        font-size: 14px;
+        color: #444;
+        line-height: 1.6;
+    }
+
+    .contact-right {
+        flex: 1;
+        min-width: 300px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        background: #fff;
+        border-radius: 0 16px 16px 0;
+    }
+
+    .info-card {
+        background: #fff;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        border-radius: 12px;
+        text-align: left;
+        transition: transform 0.3s;
+    }
+
+    .info-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .info-card i {
+        font-size: 24px;
+        color: #a64ac9;
+        margin-bottom: 8px;
+    }
+
+    .info-card h3 {
+        margin: 0;
+        font-size: 16px;
+        color: #333;
+    }
+
+    .info-card p {
+        font-size: 14px;
+        color: #555;
+    }
+
+    /* ===== Animations ===== */
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes fadeInLeft {
+        from {
+            opacity: 0;
+            transform: translateX(-40px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    @keyframes fadeInRight {
+        from {
+            opacity: 0;
+            transform: translateX(40px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    /* ===== Apply Animations ===== */
+
+    .contact-left,
+    .contact-right {
+        animation: fadeInUp 1s ease-in-out forwards;
+        opacity: 0;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form button {
+        animation: fadeInLeft 1s ease forwards;
+        animation-delay: 0.3s;
+        opacity: 0;
+    }
+
+    .social-links a {
+        animation: fadeInLeft 1s ease forwards;
+        animation-delay: 0.5s;
+        opacity: 0;
+    }
+
+    .contact-text {
+        animation: fadeInLeft 1s ease forwards;
+        animation-delay: 0.6s;
+        opacity: 0;
+    }
+
+    .info-card {
+        animation: fadeInRight 1s ease forwards;
+        animation-delay: 0.4s;
+        opacity: 0;
+    }
+
+    /* Optional: Add delay to each info card */
+    .contact-right .info-card:nth-child(1) {
+        animation-delay: 0.4s;
+    }
+
+    .contact-right .info-card:nth-child(2) {
+        animation-delay: 0.6s;
+    }
+
+    .contact-right .info-card:nth-child(3) {
+        animation-delay: 0.8s;
+    }
+</style>
+
+<body>
+
+    <section class="contact-wrapper">
+
+        <!-- فرم تماس -->
+        <div class="contact-left">
+            <form class="contact-form">
+                <input type="email" placeholder="Email" required>
+                <input type="text" placeholder="Name" required>
+                <textarea placeholder="Message" rows="5" required></textarea>
+                <button type="submit">SUBMIT</button>
+            </form>
+
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+
+            <div class="contact-text">
+                <h2>Get in touch</h2>
+                <p>We can assure reliability, low cost fares and most important, with safety and comfort in mind.</p>
+            </div>
+        </div>
+
+        <!-- کارت‌های اطلاعات -->
+        <div class="contact-right">
+            <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>OUR MAIN OFFICE</h3>
+                <p>Park sabz St, Broadway St, Herat, NY 102</p>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-phone"></i>
+                <h3>PHONE NUMBER</h3>
+                <p>888-0123-4567 (Toll Free)</p>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-envelope"></i>
+                <h3>EMAIL</h3>
+                <p>help@psybloom.com</p>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Articles | PsyBloom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .articles-section {
+        padding: 60px 20px;
+        background: #f4fafd;
+        max-width: 1200px;
+        margin: auto;
+        text-align: center;
+    }
+
+    .articles-section h2 {
+        font-size: 32px;
+        margin-bottom: 40px;
+        color: #005a7c;
+    }
+
+    .articles-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+
+    .article-card {
+        background: white;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        padding-bottom: 20px;
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.6s ease;
+    }
+
+    .article-card.animate.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .article-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .article-card h3 {
+        padding: 20px 15px 10px;
+        font-size: 20px;
+        color: #007f99;
+    }
+
+    .article-card p {
+        padding: 0 15px;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #444;
+    }
+
+    .explore-btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 18px;
+        background: #00aaff;
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background 0.3s ease;
+    }
+
+    .explore-btn:hover {
+        background: #0088cc;
+    }
+</style>
+
+<body>
+
+    <section class="articles-section">
+        <h2>Psychology Articles</h2>
+        <div class="articles-grid">
+
+            <div class="article-card animate">
+                <img src="istockphoto-1352000183-612x612.jpg" alt="Article 1">
+                <h3>Understanding Cognitive Behavioral Therapy</h3>
+                <p>
+                    CBT is a widely used approach for treating depression, anxiety, and other mental health disorders.
+                    It focuses on challenging and changing unhelpful thoughts and behaviors, improving emotional
+                    regulation, and developing coping strategies.
+                </p>
+                <a href="https://www.apa.org/pubs/databases/psycinfo?utm_source=chatgpt.com" class="explore-btn">Explore
+                    More</a>
+            </div>
+
+            <div class="article-card animate">
+                <img src="fpsyg-12-731721-g001.jpg" alt="Article 2">
+                <h3>The Psychology of Childhood Development</h3>
+                <p>
+                    This article explores the stages of emotional, cognitive, and social development in children. It
+                    highlights key milestones, attachment theory, and early interventions for psychological health in
+                    children and adolescents.
+                </p>
+                <a href="https://www.apa.org/pubs/databases/psycinfo?utm_source=chatgpt.com" class="explore-btn">Explore
+                    More</a>
+            </div>
+
+            <div class="article-card animate">
+                <img src="images (1).jpeg" alt="Article 3">
+                <h3>Trauma and Emotional Healing</h3>
+                <p>
+                    Psychological trauma can deeply affect the mind. This article discusses trauma-informed care, PTSD,
+                    and how therapy helps individuals rebuild a sense of safety and trust after traumatic experiences.
+                </p>
+                <a href="https://www.apa.org/pubs/databases/psycinfo?utm_source=chatgpt.com" class="explore-btn">Explore
+                    More</a>
+            </div>
+
+            <!-- <div class="article-card animate">
+      <img src="article4.jpg" alt="Article 4">
+      <h3>Family Dynamics in Mental Health</h3>
+      <p>
+        The role of family systems in shaping psychological wellbeing is crucial. This article looks at communication patterns, parenting styles, and therapy approaches for healthier family interactions and mental resilience.
+      </p>
+      <a href="#" class="explore-btn">Explore More</a>
+    </div> -->
+
+        </div>
+    </section>
+
+    <script>
+        window.addEventListener("load", () => {
+            const elements = document.querySelectorAll(".animate");
+            elements.forEach(el => el.classList.add("show"));
+        });
+    </script>
+</body>
+
+</html>
